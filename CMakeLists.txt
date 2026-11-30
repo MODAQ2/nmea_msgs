@@ -22,6 +22,11 @@ rosidl_generate_interfaces(${PROJECT_NAME}
    "msg/Gpvtg.msg"
    "msg/Gpzda.msg"
    "msg/Gphdt.msg"
+   "msg/XdrMeasurement.msg"
+   "msg/Xdr.msg"
+   "msg/Wimwv.msg"
+   "msg/Wimda.msg"
+   "msg/Tirot.msg"
    DEPENDENCIES std_msgs
 )
 
