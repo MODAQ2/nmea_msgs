@@ -38,6 +38,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
    "msg/Mwd.msg"
    "msg/Vwr.msg"
    "msg/Vwt.msg"
+   "msg/Psvsw.msg"
    DEPENDENCIES std_msgs
 )
 
